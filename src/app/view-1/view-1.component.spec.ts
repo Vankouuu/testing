@@ -1,5 +1,9 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { NoopAnimationsModule } from '@angular/platform-browser/animations';
+import { HttpClientTestingModule } from '@angular/common/http/testing';
 
+import { IGX_GRID_DIRECTIVES } from 'igniteui-angular';
 import { View1Component } from './view-1.component';
 
 describe('View1Component', () => {
@@ -8,7 +12,7 @@ describe('View1Component', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [View1Component]
+      imports: [View1Component, NoopAnimationsModule, FormsModule, ReactiveFormsModule, HttpClientTestingModule, IGX_GRID_DIRECTIVES]
     })
     .compileComponents();
 
